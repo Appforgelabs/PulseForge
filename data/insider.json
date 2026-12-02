@@ -1,8 +1,107 @@
 {
-  "last_updated": "2026-12-01T11:18:34.744603",
-  "from_date": "2026-11-01",
-  "to_date": "2026-12-01",
+  "last_updated": "2026-12-02T17:55:14.768118",
+  "from_date": "2026-11-02",
+  "to_date": "2026-12-02",
   "transactions": [
+    {
+      "ticker": "AAPL",
+      "name": "Khan Sabih",
+      "date": "2026-11-27",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 1010919,
+      "price": 356.26,
+      "value": 360150002.94
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Malka Meyer",
+      "date": "2026-11-25",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "Purchase",
+      "shares": 4164927,
+      "price": 62.8934,
+      "value": 261946419.7818
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Malka Meyer",
+      "date": "2026-11-25",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "Purchase",
+      "shares": 4159546,
+      "price": 62.3452,
+      "value": 259327727.2792
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Khan Sabih",
+      "date": "2026-11-25",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 1065919,
+      "price": 349.38,
+      "value": 372410780.21999997
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Schindler Philipp",
+      "date": "2026-11-25",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "C",
+      "shares": 942462,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Schindler Philipp",
+      "date": "2026-11-25",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 62256,
+      "price": 276.58,
+      "value": 17218764.48
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Schindler Philipp",
+      "date": "2026-11-25",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "C",
+      "shares": 64272,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Saraci Marsida",
+      "date": "2026-11-25",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "C",
+      "shares": 29339,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Saraci Marsida",
+      "date": "2026-11-25",
+      "filing_date": "2026-11-30",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 588,
+      "price": 276.58,
+      "value": 162629.03999999998
+    },
     {
       "ticker": "PLTR",
       "name": "Buckley Jeffrey",
@@ -24,6 +123,17 @@
       "shares": 41190,
       "price": 252.23,
       "value": 10389353.7
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Newstead Jennifer",
+      "date": "2026-11-24",
+      "filing_date": "2026-11-25",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 22802,
+      "price": 347.56,
+      "value": 7925063.12
     },
     {
       "ticker": "PLTR",
@@ -114,6 +224,61 @@
       "value": 5685053.2650999995
     },
     {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-23",
+      "filing_date": "2026-11-25",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 73765,
+      "price": 600,
+      "value": 44259000
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-23",
+      "filing_date": "2026-11-25",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5260,
+      "price": 600,
+      "value": 3156000
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-23",
+      "filing_date": "2026-11-25",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 662,
+      "price": 600,
+      "value": 397200
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-23",
+      "filing_date": "2026-11-25",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5260,
+      "price": 600,
+      "value": 3156000
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-23",
+      "filing_date": "2026-11-25",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 10016,
+      "price": 600,
+      "value": 6009600
+    },
+    {
       "ticker": "SOFI",
       "name": "Keough Kelli",
       "date": "2026-11-20",
@@ -143,61 +308,6 @@
       "type": "BUY",
       "code": "Grant",
       "shares": 246407,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Shriram Kavitark Ram",
-      "date": "2026-11-20",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 92502,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Shriram Kavitark Ram",
-      "date": "2026-11-20",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 148380,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Shriram Kavitark Ram",
-      "date": "2026-11-20",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 184128,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Shriram Kavitark Ram",
-      "date": "2026-11-20",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 148380,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Shriram Kavitark Ram",
-      "date": "2026-11-20",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 476024,
       "price": 0,
       "value": 0
     },
@@ -290,28 +400,6 @@
       "value": 930285.7899999999
     },
     {
-      "ticker": "HOOD",
-      "name": "Bhatt Baiju",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 19100,
-      "price": 68.7238,
-      "value": 1312624.5799999998
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Bhatt Baiju",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 49487,
-      "price": 67.9875,
-      "value": 3364497.4124999996
-    },
-    {
       "ticker": "SOFI",
       "name": "Schuppenhauer Eric",
       "date": "2026-11-17",
@@ -332,61 +420,6 @@
       "shares": 247189,
       "price": 14.431,
       "value": 3567184.459
-    },
-    {
-      "ticker": "META",
-      "name": "Li Susan J",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 13186,
-      "price": 625.96,
-      "value": 8253908.5600000005
-    },
-    {
-      "ticker": "META",
-      "name": "Li Susan J",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 13266,
-      "price": 625.2964,
-      "value": 8295182.0424
-    },
-    {
-      "ticker": "META",
-      "name": "Li Susan J",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 13546,
-      "price": 624.1334,
-      "value": 8454511.036400001
-    },
-    {
-      "ticker": "META",
-      "name": "Li Susan J",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 14156,
-      "price": 623.1286,
-      "value": 8821008.4616
-    },
-    {
-      "ticker": "META",
-      "name": "Li Susan J",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 15385,
-      "price": 622.1192,
-      "value": 9571303.891999999
     },
     {
       "ticker": "AAPL",
@@ -431,28 +464,6 @@
       "shares": 3559576,
       "price": 0,
       "value": 0
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Levinson Arthur D",
-      "date": "2026-11-16",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 3609576,
-      "price": 353.43,
-      "value": 1275732445.68
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Levinson Arthur D",
-      "date": "2026-11-16",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 3662784,
-      "price": 352.26,
-      "value": 1290252291.84
     },
     {
       "ticker": "AMD",
@@ -607,17 +618,6 @@
       "shares": 54412,
       "price": 531,
       "value": 28892772
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Newstead Jennifer",
-      "date": "2026-11-10",
-      "filing_date": "2026-11-12",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 27598,
-      "price": 351.36,
-      "value": 9696833.280000001
     },
     {
       "ticker": "MSFT",
