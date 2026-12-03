@@ -1,8 +1,30 @@
 {
-  "last_updated": "2026-12-02T17:55:14.768118",
-  "from_date": "2026-11-02",
-  "to_date": "2026-12-02",
+  "last_updated": "2026-12-03T21:53:34.882463",
+  "from_date": "2026-11-03",
+  "to_date": "2026-12-03",
   "transactions": [
+    {
+      "ticker": "MSFT",
+      "name": "Coleman Amy",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-01",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 50387,
+      "price": 492.85,
+      "value": 24833232.950000003
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Jolla Alice L.",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-01",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 80677,
+      "price": 492.85,
+      "value": 39761659.45
+    },
     {
       "ticker": "AAPL",
       "name": "Khan Sabih",
@@ -631,17 +653,6 @@
       "value": 298680381.7497
     },
     {
-      "ticker": "MSFT",
-      "name": "Hood Amy",
-      "date": "2026-11-09",
-      "filing_date": "2026-11-10",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 549484,
-      "price": 544.2359,
-      "value": 299048919.2756
-    },
-    {
       "ticker": "NFLX",
       "name": "Peters Gregory K",
       "date": "2026-11-09",
@@ -693,17 +704,6 @@
       "type": "BUY",
       "code": "Option Exercise",
       "shares": 235803,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Nadella Satya",
-      "date": "2026-11-06",
-      "filing_date": "2026-11-09",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 482059,
       "price": 0,
       "value": 0
     },
