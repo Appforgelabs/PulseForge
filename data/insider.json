@@ -1,8 +1,129 @@
 {
-  "last_updated": "2026-12-03T21:53:34.882463",
-  "from_date": "2026-11-03",
-  "to_date": "2026-12-03",
+  "last_updated": "2026-12-04T11:20:24.282748",
+  "from_date": "2026-11-04",
+  "to_date": "2026-12-04",
   "transactions": [
+    {
+      "ticker": "GOOGL",
+      "name": "Arnold Frances",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 19075,
+      "price": 291.67,
+      "value": 5563605.25
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Hoag Jay C",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 1024,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Mather Ann",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 1024,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Mertz Elinor",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 1025,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Barton Richard N",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 1024,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Rice Susan E",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 1024,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 73357,
+      "price": 630.99,
+      "value": 46287533.43
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5178,
+      "price": 630.99,
+      "value": 3267266.22
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 605,
+      "price": 630.99,
+      "value": 381748.95
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5178,
+      "price": 630.99,
+      "value": 3267266.22
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 9179,
+      "price": 630.99,
+      "value": 5791857.21
+    },
     {
       "ticker": "MSFT",
       "name": "Coleman Amy",
@@ -24,6 +145,50 @@
       "shares": 80677,
       "price": 492.85,
       "value": 39761659.45
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Sergey Brin",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "C",
+      "shares": 357863158,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Sergey Brin",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Gift",
+      "shares": 359101692,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Sergey Brin",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "Gift",
+      "shares": 37469,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Sergey Brin",
+      "date": "2026-11-30",
+      "filing_date": "2026-12-02",
+      "type": "BUY",
+      "code": "C",
+      "shares": 95689,
+      "price": 0,
+      "value": 0
     },
     {
       "ticker": "AAPL",
@@ -68,61 +233,6 @@
       "shares": 1065919,
       "price": 349.38,
       "value": 372410780.21999997
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Schindler Philipp",
-      "date": "2026-11-25",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "C",
-      "shares": 942462,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Schindler Philipp",
-      "date": "2026-11-25",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 62256,
-      "price": 276.58,
-      "value": 17218764.48
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Schindler Philipp",
-      "date": "2026-11-25",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "C",
-      "shares": 64272,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Saraci Marsida",
-      "date": "2026-11-25",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "C",
-      "shares": 29339,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Saraci Marsida",
-      "date": "2026-11-25",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 588,
-      "price": 276.58,
-      "value": 162629.03999999998
     },
     {
       "ticker": "PLTR",
@@ -244,61 +354,6 @@
       "shares": 22079,
       "price": 257.4869,
       "value": 5685053.2650999995
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-25",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 73765,
-      "price": 600,
-      "value": 44259000
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-25",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 5260,
-      "price": 600,
-      "value": 3156000
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-25",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 662,
-      "price": 600,
-      "value": 397200
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-25",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 5260,
-      "price": 600,
-      "value": 3156000
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-25",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 10016,
-      "price": 600,
-      "value": 6009600
     },
     {
       "ticker": "SOFI",
@@ -653,17 +708,6 @@
       "value": 298680381.7497
     },
     {
-      "ticker": "NFLX",
-      "name": "Peters Gregory K",
-      "date": "2026-11-09",
-      "filing_date": "2026-11-10",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 119412,
-      "price": 63.6186,
-      "value": 7596824.2632
-    },
-    {
       "ticker": "NIO",
       "name": "Wen Yonggang",
       "date": "2026-11-06",
@@ -704,50 +748,6 @@
       "type": "BUY",
       "code": "Option Exercise",
       "shares": 235803,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Sarandos Theodore A",
-      "date": "2026-11-04",
-      "filing_date": "2026-11-05",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 178954,
-      "price": 66.1998,
-      "value": 11846719.0092
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Neumann Spencer Adam",
-      "date": "2026-11-04",
-      "filing_date": "2026-11-05",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 73787,
-      "price": 66.1525,
-      "value": 4881194.5175
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Hyman David A",
-      "date": "2026-11-04",
-      "filing_date": "2026-11-04",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 166100,
-      "price": 64.55,
-      "value": 10721755.0
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Sarandos Theodore A",
-      "date": "2026-11-03",
-      "filing_date": "2026-11-05",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 112144,
       "price": 0,
       "value": 0
     }
