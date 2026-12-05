@@ -1,8 +1,129 @@
 {
-  "last_updated": "2026-12-04T11:20:24.282748",
-  "from_date": "2026-11-04",
-  "to_date": "2026-12-04",
+  "last_updated": "2026-12-05T03:56:10.149229",
+  "from_date": "2026-11-05",
+  "to_date": "2026-12-05",
   "transactions": [
+    {
+      "ticker": "PLTR",
+      "name": "Stat Lauren Elaina Friedman",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 43655,
+      "price": 180,
+      "value": 7857900
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Sankar Shyam",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "C",
+      "shares": 2828598,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Sankar Shyam",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 795261,
+      "price": 175.0168,
+      "value": 139184035.3848
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Sankar Shyam",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "C",
+      "shares": 910581,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Herrington Douglas J",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 487835,
+      "price": 254.52,
+      "value": 124163764.2
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Verma Shiv",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 165416,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Verma Shiv",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 48461,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Verma Shiv",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 73225,
+      "price": 69.31,
+      "value": 5075224.75
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Verma Shiv",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 90181,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Loop Paula",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 94536,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Newstead Jennifer",
+      "date": "2026-12-01",
+      "filing_date": "2026-12-03",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 20404,
+      "price": 350.93,
+      "value": 7160375.72
+    },
     {
       "ticker": "GOOGL",
       "name": "Arnold Frances",
@@ -202,28 +323,6 @@
       "value": 360150002.94
     },
     {
-      "ticker": "HOOD",
-      "name": "Malka Meyer",
-      "date": "2026-11-25",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "Purchase",
-      "shares": 4164927,
-      "price": 62.8934,
-      "value": 261946419.7818
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Malka Meyer",
-      "date": "2026-11-25",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "Purchase",
-      "shares": 4159546,
-      "price": 62.3452,
-      "value": 259327727.2792
-    },
-    {
       "ticker": "AAPL",
       "name": "Khan Sabih",
       "date": "2026-11-25",
@@ -268,50 +367,6 @@
       "value": 7925063.12
     },
     {
-      "ticker": "PLTR",
-      "name": "Sankar Shyam",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 795261,
-      "price": 160.8975,
-      "value": 127955506.7475
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Sankar Shyam",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 795673,
-      "price": 160.1522,
-      "value": 127428781.43059999
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Sankar Shyam",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 797399,
-      "price": 159.2017,
-      "value": 126947276.3783
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Sankar Shyam",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 803587,
-      "price": 158.1873,
-      "value": 127117257.8451
-    },
-    {
       "ticker": "AMZN",
       "name": "Garman Matthew S",
       "date": "2026-11-23",
@@ -343,17 +398,6 @@
       "shares": 22036,
       "price": 258.7133,
       "value": 5701006.2788
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Garman Matthew S",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 22079,
-      "price": 257.4869,
-      "value": 5685053.2650999995
     },
     {
       "ticker": "SOFI",
@@ -444,39 +488,6 @@
       "value": 408753144.84959996
     },
     {
-      "ticker": "HOOD",
-      "name": "Bhatt Baiju",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "C",
-      "shares": 46685267,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Bhatt Baiju",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 512,
-      "price": 70.8747,
-      "value": 36287.8464
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Bhatt Baiju",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 13300,
-      "price": 69.9463,
-      "value": 930285.7899999999
-    },
-    {
       "ticker": "SOFI",
       "name": "Schuppenhauer Eric",
       "date": "2026-11-17",
@@ -530,17 +541,6 @@
       "shares": 50836,
       "price": 523.88,
       "value": 26631963.68
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Levinson Arthur D",
-      "date": "2026-11-16",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 3559576,
-      "price": 0,
-      "value": 0
     },
     {
       "ticker": "AMD",
