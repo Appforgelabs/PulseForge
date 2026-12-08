@@ -1,8 +1,19 @@
 {
-  "last_updated": "2026-12-05T03:56:10.149229",
-  "from_date": "2026-11-05",
-  "to_date": "2026-12-05",
+  "last_updated": "2026-12-08T07:56:41.610777",
+  "from_date": "2026-11-08",
+  "to_date": "2026-12-08",
   "transactions": [
+    {
+      "ticker": "NVDA",
+      "name": "Coxe Tench",
+      "date": "2026-12-02",
+      "filing_date": "2026-12-04",
+      "type": "BUY",
+      "code": "Gift",
+      "shares": 22671360,
+      "price": 0,
+      "value": 0
+    },
     {
       "ticker": "PLTR",
       "name": "Stat Lauren Elaina Friedman",
@@ -477,17 +488,6 @@
       "value": 411813274.223
     },
     {
-      "ticker": "NVDA",
-      "name": "Teter Timothy S.",
-      "date": "2026-11-19",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2665224,
-      "price": 153.3654,
-      "value": 408753144.84959996
-    },
-    {
       "ticker": "SOFI",
       "name": "Schuppenhauer Eric",
       "date": "2026-11-17",
@@ -706,50 +706,6 @@
       "shares": 548091,
       "price": 544.9467,
       "value": 298680381.7497
-    },
-    {
-      "ticker": "NIO",
-      "name": "Wen Yonggang",
-      "date": "2026-11-06",
-      "filing_date": "2026-11-06",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 78004,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "NIO",
-      "name": "Wen Yonggang",
-      "date": "2026-11-06",
-      "filing_date": "2026-11-06",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 198003,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "NIO",
-      "name": "Wu Hai (Hector)",
-      "date": "2026-11-06",
-      "filing_date": "2026-11-06",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 85804,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "NIO",
-      "name": "Wu Hai (Hector)",
-      "date": "2026-11-06",
-      "filing_date": "2026-11-06",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 235803,
-      "price": 0,
-      "value": 0
     }
   ]
 }
