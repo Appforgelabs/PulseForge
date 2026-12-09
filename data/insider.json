@@ -1,8 +1,52 @@
 {
-  "last_updated": "2026-12-08T07:56:41.610777",
-  "from_date": "2026-11-08",
-  "to_date": "2026-12-08",
+  "last_updated": "2026-12-09T07:16:23.314639",
+  "from_date": "2026-11-09",
+  "to_date": "2026-12-09",
   "transactions": [
+    {
+      "ticker": "HOOD",
+      "name": "Verma Shiv",
+      "date": "2026-12-03",
+      "filing_date": "2026-12-07",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 68225,
+      "price": 73.7114,
+      "value": 5028960.265
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Verma Shiv",
+      "date": "2026-12-03",
+      "filing_date": "2026-12-07",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 68925,
+      "price": 72.9908,
+      "value": 5030890.89
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Verma Shiv",
+      "date": "2026-12-03",
+      "filing_date": "2026-12-07",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 72025,
+      "price": 72.0411,
+      "value": 5188760.2275
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Verma Shiv",
+      "date": "2026-12-03",
+      "filing_date": "2026-12-07",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 72687,
+      "price": 70.722,
+      "value": 5140570.0139999995
+    },
     {
       "ticker": "NVDA",
       "name": "Coxe Tench",
@@ -77,50 +121,6 @@
       "type": "BUY",
       "code": "Option Exercise",
       "shares": 165416,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Verma Shiv",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 48461,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Verma Shiv",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 73225,
-      "price": 69.31,
-      "value": 5075224.75
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Verma Shiv",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 90181,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Loop Paula",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 94536,
       "price": 0,
       "value": 0
     },
