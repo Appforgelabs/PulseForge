@@ -1,8 +1,96 @@
 {
-  "last_updated": "2026-12-09T07:16:23.314639",
-  "from_date": "2026-11-09",
-  "to_date": "2026-12-09",
+  "last_updated": "2026-12-10T10:55:09.237405",
+  "from_date": "2026-11-10",
+  "to_date": "2026-12-10",
   "transactions": [
+    {
+      "ticker": "TSLA",
+      "name": "Taneja Vaibhav",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-08",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 29613,
+      "price": 364.722,
+      "value": 10800512.586
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Stanton John W",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-08",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 84316,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Di Sibio Carmine",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-08",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 275,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Walmsley Emma N",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-08",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 1527,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Rainey John D",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-08",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 558,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "MSFT",
+      "name": "List Teri",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-08",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 137,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Taneja Vaibhav",
+      "date": "2026-12-05",
+      "filing_date": "2026-12-08",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 45767,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Taneja Vaibhav",
+      "date": "2026-12-05",
+      "filing_date": "2026-12-08",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 32510,
+      "price": 0,
+      "value": 0
+    },
     {
       "ticker": "HOOD",
       "name": "Verma Shiv",
@@ -255,28 +343,6 @@
       "shares": 9179,
       "price": 630.99,
       "value": 5791857.21
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Coleman Amy",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-01",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 50387,
-      "price": 492.85,
-      "value": 24833232.950000003
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Jolla Alice L.",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-01",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 80677,
-      "price": 492.85,
-      "value": 39761659.45
     },
     {
       "ticker": "GOOGL",
@@ -532,17 +598,6 @@
       "value": 13655453
     },
     {
-      "ticker": "MSFT",
-      "name": "Coleman Amy",
-      "date": "2026-11-16",
-      "filing_date": "2026-11-16",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 50836,
-      "price": 523.88,
-      "value": 26631963.68
-    },
-    {
       "ticker": "AMD",
       "name": "Su Lisa T",
       "date": "2026-11-16",
@@ -684,28 +739,6 @@
       "shares": 222883,
       "price": 0,
       "value": 0
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Numoto Takeshi",
-      "date": "2026-11-10",
-      "filing_date": "2026-11-12",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 54412,
-      "price": 531,
-      "value": 28892772
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Hood Amy",
-      "date": "2026-11-09",
-      "filing_date": "2026-11-10",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 548091,
-      "price": 544.9467,
-      "value": 298680381.7497
     }
   ]
 }
