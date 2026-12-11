@@ -1,66 +1,66 @@
 {
-  "last_updated": "2026-12-10T10:54:49.110736",
+  "last_updated": "2026-12-11T11:50:15.144198",
   "stocks": [
     {
       "ticker": "TSLA",
-      "price": 349.02,
-      "change_pct": -4.2994,
+      "price": 347.87,
+      "change_pct": -0.3295,
       "volume": null,
-      "signal": "BEARISH",
+      "signal": "NEUTRAL",
       "source": "finnhub",
       "notes": ""
     },
     {
       "ticker": "PLTR",
-      "price": 188.41,
-      "change_pct": 2.1635,
-      "volume": null,
-      "signal": "BULLISH",
-      "source": "finnhub",
-      "notes": ""
-    },
-    {
-      "ticker": "AMZN",
-      "price": 257.55,
-      "change_pct": -0.7247,
-      "volume": null,
-      "signal": "NEUTRAL",
-      "source": "finnhub",
-      "notes": ""
-    },
-    {
-      "ticker": "HOOD",
-      "price": 74.35,
-      "change_pct": 7.1634,
-      "volume": null,
-      "signal": "BULLISH",
-      "source": "finnhub",
-      "notes": ""
-    },
-    {
-      "ticker": "SOFI",
-      "price": 13.33,
-      "change_pct": 1.9113,
-      "volume": null,
-      "signal": "BULLISH",
-      "source": "finnhub",
-      "notes": ""
-    },
-    {
-      "ticker": "RIVN",
-      "price": 10.81,
-      "change_pct": -8.6993,
+      "price": 180.87,
+      "change_pct": -4.0019,
       "volume": null,
       "signal": "BEARISH",
       "source": "finnhub",
       "notes": ""
     },
     {
-      "ticker": "NIO",
-      "price": 2.31,
-      "change_pct": -0.431,
+      "ticker": "AMZN",
+      "price": 249.89,
+      "change_pct": -2.9742,
       "volume": null,
-      "signal": "NEUTRAL",
+      "signal": "BEARISH",
+      "source": "finnhub",
+      "notes": ""
+    },
+    {
+      "ticker": "HOOD",
+      "price": 69.2,
+      "change_pct": -6.9267,
+      "volume": null,
+      "signal": "BEARISH",
+      "source": "finnhub",
+      "notes": ""
+    },
+    {
+      "ticker": "SOFI",
+      "price": 12.65,
+      "change_pct": -5.1013,
+      "volume": null,
+      "signal": "BEARISH",
+      "source": "finnhub",
+      "notes": ""
+    },
+    {
+      "ticker": "RIVN",
+      "price": 11.01,
+      "change_pct": 1.8501,
+      "volume": null,
+      "signal": "BULLISH",
+      "source": "finnhub",
+      "notes": ""
+    },
+    {
+      "ticker": "NIO",
+      "price": 2.48,
+      "change_pct": 7.3593,
+      "volume": null,
+      "signal": "BULLISH",
       "source": "finnhub",
       "notes": ""
     }

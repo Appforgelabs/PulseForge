@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-10T10:55:09.237405",
-  "from_date": "2026-11-10",
-  "to_date": "2026-12-10",
+  "last_updated": "2026-12-11T11:50:36.782516",
+  "from_date": "2026-11-11",
+  "to_date": "2026-12-11",
   "transactions": [
     {
       "ticker": "TSLA",
@@ -13,6 +13,72 @@
       "shares": 29613,
       "price": 364.722,
       "value": 10800512.586
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Dabiri John",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-09",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 14935,
+      "price": 129.72,
+      "value": 1937368.2
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-09",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 72949,
+      "price": 638.48,
+      "value": 46576477.52
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-09",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5096,
+      "price": 638.48,
+      "value": 3253694.08
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-09",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 548,
+      "price": 638.48,
+      "value": 349887.04000000004
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-09",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5096,
+      "price": 638.48,
+      "value": 3253694.08
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-07",
+      "filing_date": "2026-12-09",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 8342,
+      "price": 638.48,
+      "value": 5326200.16
     },
     {
       "ticker": "MSFT",
@@ -290,61 +356,6 @@
       "value": 0
     },
     {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 73357,
-      "price": 630.99,
-      "value": 46287533.43
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 5178,
-      "price": 630.99,
-      "value": 3267266.22
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 605,
-      "price": 630.99,
-      "value": 381748.95
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 5178,
-      "price": 630.99,
-      "value": 3267266.22
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 9179,
-      "price": 630.99,
-      "value": 5791857.21
-    },
-    {
       "ticker": "GOOGL",
       "name": "Sergey Brin",
       "date": "2026-11-30",
@@ -541,17 +552,6 @@
       "shares": 2661453,
       "price": 155.5607,
       "value": 414017491.6971
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Teter Timothy S.",
-      "date": "2026-11-19",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2663765,
-      "price": 154.5982,
-      "value": 411813274.223
     },
     {
       "ticker": "SOFI",
