@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-11T11:50:15.144198",
+  "last_updated": "2026-12-12T12:00:38.684399",
   "notes": [
-    "\u26a0\ufe0f VIX elevated at 25.5 \u2014 market pricing in uncertainty",
-    "S&P 500 below 50-day MA ($750) \u2014 cautious positioning warranted",
-    "10Y Treasury Yield: 4.93%",
-    "US Dollar Index (DXY): 105.12",
-    "WTI Crude Oil: $77.30",
+    "VIX at 23.2 \u2014 normal range",
+    "S&P 500 below 50-day MA ($749) \u2014 cautious positioning warranted",
+    "10Y Treasury Yield: 4.88%",
+    "US Dollar Index (DXY): 105.51",
+    "WTI Crude Oil: $77.20",
     "Pipeline v2 \u2014 data sources: Polygon.io, Yahoo Finance, Finnhub",
-    "Last run: 2026-12-11 11:50 AM ET"
+    "Last run: 2026-12-12 12:00 PM ET"
   ]
 }
