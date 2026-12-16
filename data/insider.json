@@ -1,8 +1,30 @@
 {
-  "last_updated": "2026-12-15T16:18:14.762277",
-  "from_date": "2026-11-15",
-  "to_date": "2026-12-15",
+  "last_updated": "2026-12-16T09:59:51.430562",
+  "from_date": "2026-11-16",
+  "to_date": "2026-12-16",
   "transactions": [
+    {
+      "ticker": "HOOD",
+      "name": "Tenev Vladimir",
+      "date": "2026-12-10",
+      "filing_date": "2026-12-14",
+      "type": "BUY",
+      "code": "C",
+      "shares": 46419572,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Tenev Vladimir",
+      "date": "2026-12-10",
+      "filing_date": "2026-12-14",
+      "type": "BUY",
+      "code": "C",
+      "shares": 1000000,
+      "price": 0,
+      "value": 0
+    },
     {
       "ticker": "NVDA",
       "name": "Kress Colette",
@@ -246,17 +268,6 @@
       "value": 5188760.2275
     },
     {
-      "ticker": "HOOD",
-      "name": "Verma Shiv",
-      "date": "2026-12-03",
-      "filing_date": "2026-12-07",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 72687,
-      "price": 70.722,
-      "value": 5140570.0139999995
-    },
-    {
       "ticker": "PLTR",
       "name": "Stat Lauren Elaina Friedman",
       "date": "2026-12-01",
@@ -310,17 +321,6 @@
       "shares": 487835,
       "price": 254.52,
       "value": 124163764.2
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Verma Shiv",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 165416,
-      "price": 0,
-      "value": 0
     },
     {
       "ticker": "AAPL",
@@ -640,50 +640,6 @@
       "shares": 2953106,
       "price": 522.91,
       "value": 1544208658.4599998
-    },
-    {
-      "ticker": "RIVN",
-      "name": "Mulvey Derek B",
-      "date": "2026-11-15",
-      "filing_date": "2026-11-17",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 289103,
-      "price": 12.18,
-      "value": 3521274.54
-    },
-    {
-      "ticker": "RIVN",
-      "name": "Venkataratnam Sreela",
-      "date": "2026-11-15",
-      "filing_date": "2026-11-17",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 544303,
-      "price": 12.18,
-      "value": 6629610.54
-    },
-    {
-      "ticker": "RIVN",
-      "name": "Scaringe Robert J",
-      "date": "2026-11-15",
-      "filing_date": "2026-11-17",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 834220,
-      "price": 12.18,
-      "value": 10160799.6
-    },
-    {
-      "ticker": "RIVN",
-      "name": "Scaringe Robert J",
-      "date": "2026-11-15",
-      "filing_date": "2026-11-17",
-      "type": "BUY",
-      "code": "C",
-      "shares": 3914797,
-      "price": 0,
-      "value": 0
     }
   ]
 }

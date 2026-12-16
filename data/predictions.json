@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-15T16:17:50.809679",
-  "timestamp": "2026-12-15T16:17:50.809679",
+  "last_updated": "2026-12-16T09:59:30.981977",
+  "timestamp": "2026-12-16T09:59:30.981977",
   "predictions": [
     {
       "name": "Trend Regime",
       "direction": "BEARISH",
-      "confidence": 77,
+      "confidence": 81,
       "horizon": "1-2 weeks",
-      "rationale": "SPY vs 20/50 SMA alignment. Price: $697.43, SMA20: $722.45, SMA50: $747.47"
+      "rationale": "SPY vs 20/50 SMA alignment. Price: $688.57, SMA20: $719.88, SMA50: $745.75"
     },
     {
       "name": "Volatility Regime",
-      "direction": "BEARISH",
-      "confidence": 53,
+      "direction": "NEUTRAL",
+      "confidence": 50,
       "horizon": "1 week",
-      "rationale": "VIX: 25.3 vs 20-day avg: 24.3. Elevated fear \u2014 potential capitulation or more downside"
+      "rationale": "VIX: 24.2 vs 20-day avg: 24.2. Normal volatility range"
     },
     {
       "name": "Pulse Momentum",
       "direction": "BEARISH",
-      "confidence": 49,
+      "confidence": 54,
       "horizon": "3-5 days",
-      "rationale": "5-day avg pulse: 37.9, trend: -31.1. Negative pulse \u2014 look for reversal signals"
+      "rationale": "5-day avg pulse: 31.5, trend: -21.8. Momentum deteriorating into fear zone"
     }
   ]
 }
