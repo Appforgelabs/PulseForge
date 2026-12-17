@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-16T09:59:30.981977",
+  "last_updated": "2026-12-17T02:54:37.328673",
   "stocks": [
     {
       "ticker": "TSLA",
-      "price": 366.18,
-      "change_pct": 0.9957,
+      "price": 363.56,
+      "change_pct": -0.7155,
       "volume": null,
       "signal": "NEUTRAL",
       "source": "finnhub",
@@ -12,17 +12,17 @@
     },
     {
       "ticker": "PLTR",
-      "price": 177.96,
-      "change_pct": 1.1769,
+      "price": 182.96,
+      "change_pct": 2.8096,
       "volume": null,
-      "signal": "NEUTRAL",
+      "signal": "BULLISH",
       "source": "finnhub",
       "notes": ""
     },
     {
       "ticker": "AMZN",
-      "price": 250.87,
-      "change_pct": -0.9515,
+      "price": 250.29,
+      "change_pct": -0.2312,
       "volume": null,
       "signal": "NEUTRAL",
       "source": "finnhub",
@@ -30,35 +30,35 @@
     },
     {
       "ticker": "HOOD",
-      "price": 63.93,
-      "change_pct": -4.5108,
+      "price": 64.6,
+      "change_pct": 1.048,
       "volume": null,
-      "signal": "BEARISH",
+      "signal": "NEUTRAL",
       "source": "finnhub",
       "notes": ""
     },
     {
       "ticker": "SOFI",
-      "price": 12.04,
-      "change_pct": -3.2932,
+      "price": 11.98,
+      "change_pct": -0.4983,
       "volume": null,
-      "signal": "BEARISH",
+      "signal": "NEUTRAL",
       "source": "finnhub",
       "notes": ""
     },
     {
       "ticker": "RIVN",
-      "price": 11.61,
-      "change_pct": -2.6007,
+      "price": 11.65,
+      "change_pct": 0.3445,
       "volume": null,
-      "signal": "BEARISH",
+      "signal": "NEUTRAL",
       "source": "finnhub",
       "notes": ""
     },
     {
       "ticker": "NIO",
-      "price": 2.58,
-      "change_pct": -6.5217,
+      "price": 2.52,
+      "change_pct": -2.3256,
       "volume": null,
       "signal": "BEARISH",
       "source": "finnhub",

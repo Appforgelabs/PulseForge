@@ -1,27 +1,115 @@
 {
-  "last_updated": "2026-12-16T09:59:51.430562",
-  "from_date": "2026-11-16",
-  "to_date": "2026-12-16",
+  "last_updated": "2026-12-17T02:54:58.703666",
+  "from_date": "2026-11-17",
+  "to_date": "2026-12-17",
   "transactions": [
     {
+      "ticker": "MSFT",
+      "name": "Coleman Amy",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-15",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 50351,
+      "price": 428.19,
+      "value": 21559794.69
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Jolla Alice L.",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-15",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 80554,
+      "price": 428.19,
+      "value": 34492417.26
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Denholm Robyn M",
+      "date": "2026-12-11",
+      "filing_date": "2026-12-15",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 134387,
+      "price": 125.81,
+      "value": 16907228.47
+    },
+    {
       "ticker": "HOOD",
-      "name": "Tenev Vladimir",
-      "date": "2026-12-10",
-      "filing_date": "2026-12-14",
+      "name": "Bhatt Baiju",
+      "date": "2026-12-11",
+      "filing_date": "2026-12-15",
       "type": "BUY",
       "code": "C",
-      "shares": 46419572,
+      "shares": 46613012,
       "price": 0,
       "value": 0
     },
     {
       "ticker": "HOOD",
-      "name": "Tenev Vladimir",
-      "date": "2026-12-10",
-      "filing_date": "2026-12-14",
+      "name": "Bhatt Baiju",
+      "date": "2026-12-11",
+      "filing_date": "2026-12-15",
       "type": "BUY",
-      "code": "C",
-      "shares": 1000000,
+      "code": "Gift",
+      "shares": 1228186,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Bhatt Baiju",
+      "date": "2026-12-11",
+      "filing_date": "2026-12-15",
+      "type": "BUY",
+      "code": "Gift",
+      "shares": 938167,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Bhatt Baiju",
+      "date": "2026-12-11",
+      "filing_date": "2026-12-15",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 600,
+      "price": 67.8364,
+      "value": 40701.84
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Bhatt Baiju",
+      "date": "2026-12-11",
+      "filing_date": "2026-12-15",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 40600,
+      "price": 67.1048,
+      "value": 2724454.88
+    },
+    {
+      "ticker": "AMD",
+      "name": "Grasby Paul Darren",
+      "date": "2026-12-11",
+      "filing_date": "2026-12-15",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 110470,
+      "price": 422.79,
+      "value": 46705611.300000004
+    },
+    {
+      "ticker": "AMD",
+      "name": "Su Lisa T",
+      "date": "2026-12-11",
+      "filing_date": "2026-12-15",
+      "type": "BUY",
+      "code": "Gift",
+      "shares": 2926264,
       "price": 0,
       "value": 0
     },
@@ -88,28 +176,6 @@
       "type": "BUY",
       "code": "Gift",
       "shares": 525974,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Rainey John D",
-      "date": "2026-12-10",
-      "filing_date": "2026-12-11",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 560,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "MSFT",
-      "name": "List Teri",
-      "date": "2026-12-10",
-      "filing_date": "2026-12-11",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 23168,
       "price": 0,
       "value": 0
     },
@@ -233,39 +299,6 @@
       "shares": 32510,
       "price": 0,
       "value": 0
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Verma Shiv",
-      "date": "2026-12-03",
-      "filing_date": "2026-12-07",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 68225,
-      "price": 73.7114,
-      "value": 5028960.265
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Verma Shiv",
-      "date": "2026-12-03",
-      "filing_date": "2026-12-07",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 68925,
-      "price": 72.9908,
-      "value": 5030890.89
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Verma Shiv",
-      "date": "2026-12-03",
-      "filing_date": "2026-12-07",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 72025,
-      "price": 72.0411,
-      "value": 5188760.2275
     },
     {
       "ticker": "PLTR",
@@ -596,50 +629,6 @@
       "shares": 26723,
       "price": 511,
       "value": 13655453
-    },
-    {
-      "ticker": "AMD",
-      "name": "Su Lisa T",
-      "date": "2026-11-16",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2951546,
-      "price": 525.94,
-      "value": 1552336103.2400002
-    },
-    {
-      "ticker": "AMD",
-      "name": "Su Lisa T",
-      "date": "2026-11-16",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2951626,
-      "price": 524.82,
-      "value": 1549072357.3200002
-    },
-    {
-      "ticker": "AMD",
-      "name": "Su Lisa T",
-      "date": "2026-11-16",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2952066,
-      "price": 523.74,
-      "value": 1546115046.84
-    },
-    {
-      "ticker": "AMD",
-      "name": "Su Lisa T",
-      "date": "2026-11-16",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2953106,
-      "price": 522.91,
-      "value": 1544208658.4599998
     }
   ]
 }
