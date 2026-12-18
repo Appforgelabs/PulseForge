@@ -1,8 +1,63 @@
 {
-  "last_updated": "2026-12-17T02:54:58.703666",
-  "from_date": "2026-11-17",
-  "to_date": "2026-12-17",
+  "last_updated": "2026-12-18T01:51:03.261305",
+  "from_date": "2026-11-18",
+  "to_date": "2026-12-18",
   "transactions": [
+    {
+      "ticker": "SOFI",
+      "name": "Schuppenhauer Eric",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 367279,
+      "price": 12.222,
+      "value": 4488883.938
+    },
+    {
+      "ticker": "SOFI",
+      "name": "Keough Kelli",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 447179,
+      "price": 12.222,
+      "value": 5465421.738
+    },
+    {
+      "ticker": "SOFI",
+      "name": "Pinto Arun",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 256154,
+      "price": 12.222,
+      "value": 3130714.188
+    },
+    {
+      "ticker": "SOFI",
+      "name": "Rishel Jeremy",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 947566,
+      "price": 12.222,
+      "value": 11581151.651999999
+    },
+    {
+      "ticker": "SOFI",
+      "name": "Lavet Robert S",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 130198,
+      "price": 12.222,
+      "value": 1591279.956
+    },
     {
       "ticker": "MSFT",
       "name": "Coleman Amy",
@@ -24,6 +79,193 @@
       "shares": 80554,
       "price": 428.19,
       "value": 34492417.26
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Zhu Xiaotong",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 566377,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Zhu Xiaotong",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 34600,
+      "price": 366.149,
+      "value": 12668755.4
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Zhu Xiaotong",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 50030,
+      "price": 363.701,
+      "value": 18195961.03
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Zhu Xiaotong",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 70000,
+      "price": 143.61,
+      "value": 10052700.000000002
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Teter Timothy S.",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 2657660,
+      "price": 129.1612,
+      "value": 343266554.792
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Teter Timothy S.",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 2666794,
+      "price": 128.5293,
+      "value": 342761166.06420004
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Teter Timothy S.",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 2683494,
+      "price": 127.2796,
+      "value": 341554042.9224
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 72541,
+      "price": 686.82,
+      "value": 49822609.620000005
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5014,
+      "price": 686.82,
+      "value": 3443715.4800000004
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 491,
+      "price": 686.82,
+      "value": 337228.62000000005
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5014,
+      "price": 686.82,
+      "value": 3443715.4800000004
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 7505,
+      "price": 686.82,
+      "value": 5154584.100000001
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Saraci Marsida",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 589,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Saraci Marsida",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 1042,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Saraci Marsida",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 802,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Saraci Marsida",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 1454,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Saraci Marsida",
+      "date": "2026-12-14",
+      "filing_date": "2026-12-16",
+      "type": "BUY",
+      "code": "Grant",
+      "shares": 636,
+      "price": 0,
+      "value": 0
     },
     {
       "ticker": "TSLA",
@@ -136,17 +378,6 @@
       "value": 393687879.6084
     },
     {
-      "ticker": "NVDA",
-      "name": "Kress Colette",
-      "date": "2026-12-10",
-      "filing_date": "2026-12-11",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2995668,
-      "price": 130.8437,
-      "value": 391964285.09160006
-    },
-    {
       "ticker": "MSFT",
       "name": "Di Sibio Carmine",
       "date": "2026-12-10",
@@ -180,28 +411,6 @@
       "value": 0
     },
     {
-      "ticker": "NVDA",
-      "name": "Parker Nicholas P.",
-      "date": "2026-12-09",
-      "filing_date": "2026-12-11",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 242441,
-      "price": 129.86,
-      "value": 31483388.26
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Teter Timothy S.",
-      "date": "2026-12-09",
-      "filing_date": "2026-12-11",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 322473,
-      "price": 129.86,
-      "value": 41876343.78
-    },
-    {
       "ticker": "AAPL",
       "name": "Newstead Jennifer",
       "date": "2026-12-08",
@@ -211,94 +420,6 @@
       "shares": 18006,
       "price": 350.37,
       "value": 6308762.22
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Taneja Vaibhav",
-      "date": "2026-12-07",
-      "filing_date": "2026-12-08",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 29613,
-      "price": 364.722,
-      "value": 10800512.586
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-07",
-      "filing_date": "2026-12-09",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 72949,
-      "price": 638.48,
-      "value": 46576477.52
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-07",
-      "filing_date": "2026-12-09",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 5096,
-      "price": 638.48,
-      "value": 3253694.08
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-07",
-      "filing_date": "2026-12-09",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 548,
-      "price": 638.48,
-      "value": 349887.04000000004
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-07",
-      "filing_date": "2026-12-09",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 5096,
-      "price": 638.48,
-      "value": 3253694.08
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-07",
-      "filing_date": "2026-12-09",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 8342,
-      "price": 638.48,
-      "value": 5326200.16
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Taneja Vaibhav",
-      "date": "2026-12-05",
-      "filing_date": "2026-12-08",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 45767,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Taneja Vaibhav",
-      "date": "2026-12-05",
-      "filing_date": "2026-12-08",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 32510,
-      "price": 0,
-      "value": 0
     },
     {
       "ticker": "PLTR",
@@ -367,17 +488,6 @@
       "value": 7160375.72
     },
     {
-      "ticker": "GOOGL",
-      "name": "Arnold Frances",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 19075,
-      "price": 291.67,
-      "value": 5563605.25
-    },
-    {
       "ticker": "NFLX",
       "name": "Hoag Jay C",
       "date": "2026-12-01",
@@ -429,50 +539,6 @@
       "type": "BUY",
       "code": "Grant",
       "shares": 1024,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Sergey Brin",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "C",
-      "shares": 357863158,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Sergey Brin",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 359101692,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Sergey Brin",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 37469,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Sergey Brin",
-      "date": "2026-11-30",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "C",
-      "shares": 95689,
       "price": 0,
       "value": 0
     },
@@ -565,17 +631,6 @@
       "value": 5701006.2788
     },
     {
-      "ticker": "SOFI",
-      "name": "Keough Kelli",
-      "date": "2026-11-20",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 387358,
-      "price": 12.834,
-      "value": 4971352.572
-    },
-    {
       "ticker": "RIVN",
       "name": "Venkataratnam Sreela",
       "date": "2026-11-20",
@@ -596,39 +651,6 @@
       "shares": 246407,
       "price": 0,
       "value": 0
-    },
-    {
-      "ticker": "SOFI",
-      "name": "Schuppenhauer Eric",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 364197,
-      "price": 14.431,
-      "value": 5255726.907
-    },
-    {
-      "ticker": "SOFI",
-      "name": "Pinto Arun",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-18",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 247189,
-      "price": 14.431,
-      "value": 3567184.459
-    },
-    {
-      "ticker": "AMD",
-      "name": "Hahn Ava",
-      "date": "2026-11-17",
-      "filing_date": "2026-11-19",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 26723,
-      "price": 511,
-      "value": 13655453
     }
   ]
 }
