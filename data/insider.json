@@ -1,8 +1,74 @@
 {
-  "last_updated": "2026-12-18T01:51:03.261305",
-  "from_date": "2026-11-18",
-  "to_date": "2026-12-18",
+  "last_updated": "2026-12-19T01:46:07.667251",
+  "from_date": "2026-11-19",
+  "to_date": "2026-12-19",
   "transactions": [
+    {
+      "ticker": "AAPL",
+      "name": "Borders Ben",
+      "date": "2026-12-16",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 38288,
+      "price": 326.64,
+      "value": 12506392.32
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Moore Alexander D.",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 1015095,
+      "price": 182.13,
+      "value": 184879252.35
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Moore Alexander D.",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 1015195,
+      "price": 181.415,
+      "value": 184171600.92499998
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Moore Alexander D.",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 1015995,
+      "price": 180.3791,
+      "value": 183264263.7045
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Moore Alexander D.",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 1019319,
+      "price": 179.3385,
+      "value": 182803140.4815
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Moore Alexander D.",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 1025251,
+      "price": 178.3995,
+      "value": 182904265.77449998
+    },
     {
       "ticker": "SOFI",
       "name": "Schuppenhauer Eric",
@@ -79,6 +145,105 @@
       "shares": 80554,
       "price": 428.19,
       "value": 34492417.26
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Borders Ben",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 1437,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Borders Ben",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Tax Withholding",
+      "shares": 38402,
+      "price": 327.68,
+      "value": 12583567.36
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Borders Ben",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 38527,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Newstead Jennifer",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 150520,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "AMD",
+      "name": "Norrod Forrest Eugene",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 333687,
+      "price": 419.68,
+      "value": 140041760.16
+    },
+    {
+      "ticker": "AMD",
+      "name": "Norrod Forrest Eugene",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 333887,
+      "price": 419.27,
+      "value": 139988802.48999998
+    },
+    {
+      "ticker": "AMD",
+      "name": "Norrod Forrest Eugene",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 338125,
+      "price": 418.16,
+      "value": 141390350.0
+    },
+    {
+      "ticker": "AMD",
+      "name": "Norrod Forrest Eugene",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 339885,
+      "price": 416.94,
+      "value": 141711651.9
+    },
+    {
+      "ticker": "AMD",
+      "name": "Norrod Forrest Eugene",
+      "date": "2026-12-15",
+      "filing_date": "2026-12-17",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 340685,
+      "price": 414.72,
+      "value": 141288883.20000002
     },
     {
       "ticker": "TSLA",
@@ -214,56 +379,56 @@
     },
     {
       "ticker": "GOOGL",
-      "name": "Saraci Marsida",
+      "name": "Arnold Frances",
       "date": "2026-12-14",
-      "filing_date": "2026-12-16",
+      "filing_date": "2026-12-17",
       "type": "BUY",
       "code": "Grant",
-      "shares": 589,
+      "shares": 879,
       "price": 0,
       "value": 0
     },
     {
       "ticker": "GOOGL",
-      "name": "Saraci Marsida",
+      "name": "Arnold Frances",
       "date": "2026-12-14",
-      "filing_date": "2026-12-16",
+      "filing_date": "2026-12-17",
       "type": "BUY",
       "code": "Grant",
-      "shares": 1042,
+      "shares": 1308,
       "price": 0,
       "value": 0
     },
     {
       "ticker": "GOOGL",
-      "name": "Saraci Marsida",
+      "name": "Arnold Frances",
       "date": "2026-12-14",
-      "filing_date": "2026-12-16",
+      "filing_date": "2026-12-17",
       "type": "BUY",
       "code": "Grant",
-      "shares": 802,
+      "shares": 781,
       "price": 0,
       "value": 0
     },
     {
       "ticker": "GOOGL",
-      "name": "Saraci Marsida",
+      "name": "Arnold Frances",
       "date": "2026-12-14",
-      "filing_date": "2026-12-16",
+      "filing_date": "2026-12-17",
       "type": "BUY",
       "code": "Grant",
-      "shares": 1454,
+      "shares": 419,
       "price": 0,
       "value": 0
     },
     {
       "ticker": "GOOGL",
-      "name": "Saraci Marsida",
+      "name": "Shriram Kavitark Ram",
       "date": "2026-12-14",
-      "filing_date": "2026-12-16",
+      "filing_date": "2026-12-17",
       "type": "BUY",
       "code": "Grant",
-      "shares": 636,
+      "shares": 879,
       "price": 0,
       "value": 0
     },
@@ -334,28 +499,6 @@
       "value": 2724454.88
     },
     {
-      "ticker": "AMD",
-      "name": "Grasby Paul Darren",
-      "date": "2026-12-11",
-      "filing_date": "2026-12-15",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 110470,
-      "price": 422.79,
-      "value": 46705611.300000004
-    },
-    {
-      "ticker": "AMD",
-      "name": "Su Lisa T",
-      "date": "2026-12-11",
-      "filing_date": "2026-12-15",
-      "type": "BUY",
-      "code": "Gift",
-      "shares": 2926264,
-      "price": 0,
-      "value": 0
-    },
-    {
       "ticker": "NVDA",
       "name": "Kress Colette",
       "date": "2026-12-10",
@@ -411,61 +554,6 @@
       "value": 0
     },
     {
-      "ticker": "AAPL",
-      "name": "Newstead Jennifer",
-      "date": "2026-12-08",
-      "filing_date": "2026-12-10",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 18006,
-      "price": 350.37,
-      "value": 6308762.22
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Stat Lauren Elaina Friedman",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 43655,
-      "price": 180,
-      "value": 7857900
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Sankar Shyam",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "C",
-      "shares": 2828598,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Sankar Shyam",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 795261,
-      "price": 175.0168,
-      "value": 139184035.3848
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Sankar Shyam",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "C",
-      "shares": 910581,
-      "price": 0,
-      "value": 0
-    },
-    {
       "ticker": "AMZN",
       "name": "Herrington Douglas J",
       "date": "2026-12-01",
@@ -475,17 +563,6 @@
       "shares": 487835,
       "price": 254.52,
       "value": 124163764.2
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Newstead Jennifer",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 20404,
-      "price": 350.93,
-      "value": 7160375.72
     },
     {
       "ticker": "NFLX",
@@ -543,39 +620,6 @@
       "value": 0
     },
     {
-      "ticker": "AAPL",
-      "name": "Khan Sabih",
-      "date": "2026-11-27",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 1010919,
-      "price": 356.26,
-      "value": 360150002.94
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Khan Sabih",
-      "date": "2026-11-25",
-      "filing_date": "2026-11-30",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 1065919,
-      "price": 349.38,
-      "value": 372410780.21999997
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Buckley Jeffrey",
-      "date": "2026-11-24",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 53443,
-      "price": 158.1,
-      "value": 8449338.299999999
-    },
-    {
       "ticker": "AMZN",
       "name": "Zapolsky David",
       "date": "2026-11-24",
@@ -585,17 +629,6 @@
       "shares": 41190,
       "price": 252.23,
       "value": 10389353.7
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Newstead Jennifer",
-      "date": "2026-11-24",
-      "filing_date": "2026-11-25",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 22802,
-      "price": 347.56,
-      "value": 7925063.12
     },
     {
       "ticker": "AMZN",
