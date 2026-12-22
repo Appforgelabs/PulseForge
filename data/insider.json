@@ -1,8 +1,30 @@
 {
-  "last_updated": "2026-12-19T01:46:07.667251",
-  "from_date": "2026-11-19",
-  "to_date": "2026-12-19",
+  "last_updated": "2026-12-22T03:36:08.388318",
+  "from_date": "2026-11-22",
+  "to_date": "2026-12-22",
   "transactions": [
+    {
+      "ticker": "TSLA",
+      "name": "Taneja Vaibhav",
+      "date": "2026-12-16",
+      "filing_date": "2026-12-18",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 6660,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Taneja Vaibhav",
+      "date": "2026-12-16",
+      "filing_date": "2026-12-18",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 36813,
+      "price": 21.03,
+      "value": 774177.39
+    },
     {
       "ticker": "AAPL",
       "name": "Borders Ben",
@@ -279,17 +301,6 @@
       "value": 18195961.03
     },
     {
-      "ticker": "TSLA",
-      "name": "Zhu Xiaotong",
-      "date": "2026-12-14",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 70000,
-      "price": 143.61,
-      "value": 10052700.000000002
-    },
-    {
       "ticker": "NVDA",
       "name": "Teter Timothy S.",
       "date": "2026-12-14",
@@ -431,17 +442,6 @@
       "shares": 879,
       "price": 0,
       "value": 0
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Denholm Robyn M",
-      "date": "2026-12-11",
-      "filing_date": "2026-12-15",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 134387,
-      "price": 125.81,
-      "value": 16907228.47
     },
     {
       "ticker": "HOOD",
@@ -662,28 +662,6 @@
       "shares": 22036,
       "price": 258.7133,
       "value": 5701006.2788
-    },
-    {
-      "ticker": "RIVN",
-      "name": "Venkataratnam Sreela",
-      "date": "2026-11-20",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 544942,
-      "price": 8.7805,
-      "value": 4784863.231
-    },
-    {
-      "ticker": "NIO",
-      "name": "Lee Denny Ting Bun",
-      "date": "2026-11-20",
-      "filing_date": "2026-11-23",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 246407,
-      "price": 0,
-      "value": 0
     }
   ]
 }
