@@ -1,8 +1,74 @@
 {
-  "last_updated": "2026-12-22T03:36:08.388318",
-  "from_date": "2026-11-22",
-  "to_date": "2026-12-22",
+  "last_updated": "2026-12-23T02:59:17.021843",
+  "from_date": "2026-11-23",
+  "to_date": "2026-12-23",
   "transactions": [
+    {
+      "ticker": "PLTR",
+      "name": "Glazer David A.",
+      "date": "2026-12-17",
+      "filing_date": "2026-12-21",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 205487,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Glazer David A.",
+      "date": "2026-12-17",
+      "filing_date": "2026-12-21",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 638671,
+      "price": 187.12,
+      "value": 119508117.52
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Glazer David A.",
+      "date": "2026-12-17",
+      "filing_date": "2026-12-21",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 647671,
+      "price": 4.72,
+      "value": 3057007.1199999996
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Bazzano Dara",
+      "date": "2026-12-17",
+      "filing_date": "2026-12-21",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 2358,
+      "price": 70,
+      "value": 165060
+    },
+    {
+      "ticker": "SOFI",
+      "name": "Hutton George Thompson",
+      "date": "2026-12-17",
+      "filing_date": "2026-12-21",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 37081,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "SOFI",
+      "name": "Hutton George Thompson",
+      "date": "2026-12-17",
+      "filing_date": "2026-12-21",
+      "type": "BUY",
+      "code": "Option Exercise",
+      "shares": 192668,
+      "price": 2.78,
+      "value": 535617.0399999999
+    },
     {
       "ticker": "TSLA",
       "name": "Taneja Vaibhav",
@@ -59,39 +125,6 @@
       "value": 184171600.92499998
     },
     {
-      "ticker": "PLTR",
-      "name": "Moore Alexander D.",
-      "date": "2026-12-15",
-      "filing_date": "2026-12-17",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 1015995,
-      "price": 180.3791,
-      "value": 183264263.7045
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Moore Alexander D.",
-      "date": "2026-12-15",
-      "filing_date": "2026-12-17",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 1019319,
-      "price": 179.3385,
-      "value": 182803140.4815
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Moore Alexander D.",
-      "date": "2026-12-15",
-      "filing_date": "2026-12-17",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 1025251,
-      "price": 178.3995,
-      "value": 182904265.77449998
-    },
-    {
       "ticker": "SOFI",
       "name": "Schuppenhauer Eric",
       "date": "2026-12-15",
@@ -123,28 +156,6 @@
       "shares": 256154,
       "price": 12.222,
       "value": 3130714.188
-    },
-    {
-      "ticker": "SOFI",
-      "name": "Rishel Jeremy",
-      "date": "2026-12-15",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 947566,
-      "price": 12.222,
-      "value": 11581151.651999999
-    },
-    {
-      "ticker": "SOFI",
-      "name": "Lavet Robert S",
-      "date": "2026-12-15",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 130198,
-      "price": 12.222,
-      "value": 1591279.956
     },
     {
       "ticker": "MSFT",
@@ -486,17 +497,6 @@
       "shares": 600,
       "price": 67.8364,
       "value": 40701.84
-    },
-    {
-      "ticker": "HOOD",
-      "name": "Bhatt Baiju",
-      "date": "2026-12-11",
-      "filing_date": "2026-12-15",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 40600,
-      "price": 67.1048,
-      "value": 2724454.88
     },
     {
       "ticker": "NVDA",
