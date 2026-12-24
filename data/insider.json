@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23T02:59:17.021843",
-  "from_date": "2026-11-23",
-  "to_date": "2026-12-23",
+  "last_updated": "2026-12-24T02:57:50.976630",
+  "from_date": "2026-11-24",
+  "to_date": "2026-12-24",
   "transactions": [
     {
       "ticker": "PLTR",
@@ -629,39 +629,6 @@
       "shares": 41190,
       "price": 252.23,
       "value": 10389353.7
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Garman Matthew S",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 21429,
-      "price": 260.68,
-      "value": 5586111.72
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Garman Matthew S",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 21693,
-      "price": 260.1289,
-      "value": 5642976.2277
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Garman Matthew S",
-      "date": "2026-11-23",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 22036,
-      "price": 258.7133,
-      "value": 5701006.2788
     }
   ]
 }
