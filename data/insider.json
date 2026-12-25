@@ -1,8 +1,74 @@
 {
-  "last_updated": "2026-12-24T02:57:50.976630",
-  "from_date": "2026-11-24",
-  "to_date": "2026-12-24",
+  "last_updated": "2026-12-25T02:50:29.209625",
+  "from_date": "2026-11-25",
+  "to_date": "2026-12-25",
   "transactions": [
+    {
+      "ticker": "AAPL",
+      "name": "Newstead Jennifer",
+      "date": "2026-12-22",
+      "filing_date": "2026-12-23",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 27016,
+      "price": 345.04,
+      "value": 9321600.64
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-21",
+      "filing_date": "2026-12-23",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 72133,
+      "price": 725,
+      "value": 52296425
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-21",
+      "filing_date": "2026-12-23",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 4932,
+      "price": 725,
+      "value": 3575700
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-21",
+      "filing_date": "2026-12-23",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 434,
+      "price": 725,
+      "value": 314650
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-21",
+      "filing_date": "2026-12-23",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 4932,
+      "price": 725,
+      "value": 3575700
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-21",
+      "filing_date": "2026-12-23",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 6668,
+      "price": 725,
+      "value": 4834300
+    },
     {
       "ticker": "PLTR",
       "name": "Glazer David A.",
@@ -213,17 +279,6 @@
       "value": 0
     },
     {
-      "ticker": "AAPL",
-      "name": "Newstead Jennifer",
-      "date": "2026-12-15",
-      "filing_date": "2026-12-17",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 150520,
-      "price": 0,
-      "value": 0
-    },
-    {
       "ticker": "AMD",
       "name": "Norrod Forrest Eugene",
       "date": "2026-12-15",
@@ -343,61 +398,6 @@
       "shares": 2683494,
       "price": 127.2796,
       "value": 341554042.9224
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-14",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 72541,
-      "price": 686.82,
-      "value": 49822609.620000005
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-14",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 5014,
-      "price": 686.82,
-      "value": 3443715.4800000004
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-14",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 491,
-      "price": 686.82,
-      "value": 337228.62000000005
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-14",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 5014,
-      "price": 686.82,
-      "value": 3443715.4800000004
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-14",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 7505,
-      "price": 686.82,
-      "value": 5154584.100000001
     },
     {
       "ticker": "GOOGL",
@@ -618,17 +618,6 @@
       "shares": 1024,
       "price": 0,
       "value": 0
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Zapolsky David",
-      "date": "2026-11-24",
-      "filing_date": "2026-11-24",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 41190,
-      "price": 252.23,
-      "value": 10389353.7
     }
   ]
 }
