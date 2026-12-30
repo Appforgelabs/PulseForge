@@ -1,8 +1,41 @@
 {
-  "last_updated": "2026-12-29T04:29:25.997164",
-  "from_date": "2026-11-29",
-  "to_date": "2026-12-29",
+  "last_updated": "2026-12-30T03:07:38.314621",
+  "from_date": "2026-11-30",
+  "to_date": "2026-12-30",
   "transactions": [
+    {
+      "ticker": "SOFI",
+      "name": "Keough Kelli",
+      "date": "2026-12-23",
+      "filing_date": "2026-12-28",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 437309,
+      "price": 13.0588,
+      "value": 5710730.7692
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Hudson Dawn E",
+      "date": "2026-12-23",
+      "filing_date": "2026-12-28",
+      "type": "BUY",
+      "code": "Gift",
+      "shares": 335098,
+      "price": 0,
+      "value": 0
+    },
+    {
+      "ticker": "NVDA",
+      "name": "Huang Jen Hsun",
+      "date": "2026-12-22",
+      "filing_date": "2026-12-28",
+      "type": "BUY",
+      "code": "Gift",
+      "shares": 500655849,
+      "price": 0,
+      "value": 0
+    },
     {
       "ticker": "AAPL",
       "name": "Newstead Jennifer",
@@ -211,17 +244,6 @@
       "shares": 447179,
       "price": 12.222,
       "value": 5465421.738
-    },
-    {
-      "ticker": "SOFI",
-      "name": "Pinto Arun",
-      "date": "2026-12-15",
-      "filing_date": "2026-12-16",
-      "type": "BUY",
-      "code": "Tax Withholding",
-      "shares": 256154,
-      "price": 12.222,
-      "value": 3130714.188
     },
     {
       "ticker": "MSFT",
@@ -497,28 +519,6 @@
       "shares": 600,
       "price": 67.8364,
       "value": 40701.84
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Kress Colette",
-      "date": "2026-12-10",
-      "filing_date": "2026-12-11",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2989078,
-      "price": 132.2792,
-      "value": 395392846.5776
-    },
-    {
-      "ticker": "NVDA",
-      "name": "Kress Colette",
-      "date": "2026-12-10",
-      "filing_date": "2026-12-11",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 2989977,
-      "price": 131.6692,
-      "value": 393687879.6084
     },
     {
       "ticker": "MSFT",
