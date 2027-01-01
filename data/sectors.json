@@ -1,70 +1,70 @@
 {
-  "last_updated": "2026-12-31T03:12:59.252523",
+  "last_updated": "2027-01-01T03:21:27.595174",
   "sectors": {
     "Technology": {
       "symbol": "XLK",
-      "price": 165.25,
-      "change_pct": -0.6314,
+      "price": 162.99,
+      "change_pct": -1.3676,
       "source": "finnhub"
     },
     "Financials": {
       "symbol": "XLF",
-      "price": 55.43,
-      "change_pct": -0.9648,
+      "price": 54.9,
+      "change_pct": -0.9562,
       "source": "finnhub"
     },
     "Energy": {
       "symbol": "XLE",
-      "price": 62.67,
-      "change_pct": -0.6972,
+      "price": 62.74,
+      "change_pct": 0.1117,
       "source": "finnhub"
     },
     "Healthcare": {
       "symbol": "XLV",
-      "price": 180.7,
-      "change_pct": -0.5558,
+      "price": 179.66,
+      "change_pct": -0.5755,
       "source": "finnhub"
     },
     "Industrials": {
       "symbol": "XLI",
-      "price": 167.89,
-      "change_pct": -0.7332,
+      "price": 165.39,
+      "change_pct": -1.4891,
       "source": "finnhub"
     },
     "Cons. Disc.": {
       "symbol": "XLY",
-      "price": 117.68,
-      "change_pct": -0.6249,
+      "price": 116.83,
+      "change_pct": -0.7223,
       "source": "finnhub"
     },
     "Cons. Staples": {
       "symbol": "XLP",
-      "price": 88.1,
-      "change_pct": -1.2775,
+      "price": 87.88,
+      "change_pct": -0.2497,
       "source": "finnhub"
     },
     "Utilities": {
       "symbol": "XLU",
-      "price": 43,
-      "change_pct": -1.3535,
+      "price": 42.62,
+      "change_pct": -0.8837,
       "source": "finnhub"
     },
     "Real Estate": {
       "symbol": "XLRE",
-      "price": 44.29,
-      "change_pct": -1.2926,
+      "price": 43.7,
+      "change_pct": -1.3321,
       "source": "finnhub"
     },
     "Comms": {
       "symbol": "XLC",
-      "price": 114.5,
-      "change_pct": -1.3101,
+      "price": 113.92,
+      "change_pct": -0.5066,
       "source": "finnhub"
     },
     "Materials": {
       "symbol": "XLB",
-      "price": 49.13,
-      "change_pct": -1.7007,
+      "price": 48.92,
+      "change_pct": -0.4274,
       "source": "finnhub"
     }
   }

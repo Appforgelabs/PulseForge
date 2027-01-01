@@ -1,8 +1,74 @@
 {
-  "last_updated": "2026-12-31T03:13:20.067532",
-  "from_date": "2026-12-01",
-  "to_date": "2026-12-31",
+  "last_updated": "2027-01-01T03:21:46.401335",
+  "from_date": "2026-12-02",
+  "to_date": "2027-01-01",
   "transactions": [
+    {
+      "ticker": "AAPL",
+      "name": "Newstead Jennifer",
+      "date": "2026-12-29",
+      "filing_date": "2026-12-30",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 24536,
+      "price": 344.24,
+      "value": 8446272.64
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-28",
+      "filing_date": "2026-12-30",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 71725,
+      "price": 725.77,
+      "value": 52055853.25
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-28",
+      "filing_date": "2026-12-30",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 4850,
+      "price": 725.77,
+      "value": 3519984.5
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-28",
+      "filing_date": "2026-12-30",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 377,
+      "price": 725.77,
+      "value": 273615.29
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-28",
+      "filing_date": "2026-12-30",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 4850,
+      "price": 725.77,
+      "value": 3519984.5
+    },
+    {
+      "ticker": "META",
+      "name": "Olivan Javier",
+      "date": "2026-12-28",
+      "filing_date": "2026-12-30",
+      "type": "BUY",
+      "code": "Sale",
+      "shares": 5831,
+      "price": 725.77,
+      "value": 4231964.87
+    },
     {
       "ticker": "SOFI",
       "name": "Keough Kelli",
@@ -46,61 +112,6 @@
       "shares": 27016,
       "price": 345.04,
       "value": 9321600.64
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-21",
-      "filing_date": "2026-12-23",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 72133,
-      "price": 725,
-      "value": 52296425
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-21",
-      "filing_date": "2026-12-23",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 4932,
-      "price": 725,
-      "value": 3575700
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-21",
-      "filing_date": "2026-12-23",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 434,
-      "price": 725,
-      "value": 314650
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-21",
-      "filing_date": "2026-12-23",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 4932,
-      "price": 725,
-      "value": 3575700
-    },
-    {
-      "ticker": "META",
-      "name": "Olivan Javier",
-      "date": "2026-12-21",
-      "filing_date": "2026-12-23",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 6668,
-      "price": 725,
-      "value": 4834300
     },
     {
       "ticker": "PLTR",
@@ -288,17 +299,6 @@
       "shares": 38402,
       "price": 327.68,
       "value": 12583567.36
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Borders Ben",
-      "date": "2026-12-15",
-      "filing_date": "2026-12-17",
-      "type": "BUY",
-      "code": "Option Exercise",
-      "shares": 38527,
-      "price": 0,
-      "value": 0
     },
     {
       "ticker": "AMD",
@@ -550,72 +550,6 @@
       "type": "BUY",
       "code": "Gift",
       "shares": 525974,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Herrington Douglas J",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-03",
-      "type": "BUY",
-      "code": "Sale",
-      "shares": 487835,
-      "price": 254.52,
-      "value": 124163764.2
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Hoag Jay C",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 1024,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Mather Ann",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 1024,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Mertz Elinor",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 1025,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Barton Richard N",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 1024,
-      "price": 0,
-      "value": 0
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Rice Susan E",
-      "date": "2026-12-01",
-      "filing_date": "2026-12-02",
-      "type": "BUY",
-      "code": "Grant",
-      "shares": 1024,
       "price": 0,
       "value": 0
     }
